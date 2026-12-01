@@ -1,7 +1,7 @@
 # 112 — Feature List
 
 Living document. Everything the app should do, collected from conversations.
-Status: **requirements gathering** — nothing built yet.
+Status: **UX framing** — prototype in docs/ux-prototype.html.
 
 ## Mission
 
@@ -57,5 +57,24 @@ Status: **requirements gathering** — nothing built yet.
 
 ### F7. Distraction blocking (phase 2)
 - Native Android companion that blocks chosen apps during focus blocks.
+
+### F8. Journal
+- Daily journal entries (night review): energy, mood, wins, distractions, free text.
+- Journal content feeds the planner (e.g. low energy → lighter tomorrow).
+
+### F9. Any-format uploads
+- Uploads of any type, mostly **images and Word (.docx)**; also PDF, .ics, CSV.
+- AI extracts dates and items and proposes them as deadlines.
+
+### F10. Daily protected "good stuff" time
+- A daily block for enjoyable, non-productive things that the planner never schedules over.
+
+## App structure — four screens
+1. **Journal & Notes**
+2. **Deadlines**
+3. **Time Blocks** (home)
+4. **Life Left & Progress**
+
+See `docs/UX.md` and `docs/ux-prototype.html`.
 
 _More features to come._
